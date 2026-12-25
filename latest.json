@@ -1,0 +1,10 @@
+{
+  "versionCode": 7,
+  "versionName": "0.7.0",
+  "apkUrl": "https://github.com/yeashk/sim-bridge-releases/releases/download/v0.7.0/sim-bridge-direct-v0.7.0.apk",
+  "sha256": "125ef470d00eba32868dbd89366aaf0cc06fd1c95d2b72b6200115adb392ffa2",
+  "sizeBytes": 3417386,
+  "changelogHe": "עדכון עצמי מובנה מאובטח (HTTPS + SHA-256) בגרסת Direct, פיצול מלא לשתי גרסאות (Direct ו-Google Play), ושיפורי יציבות.",
+  "changelogEn": "Built-in secure in-app updater (HTTPS + SHA-256) in the Direct flavor, clean Direct/Play distribution split, and stability improvements.",
+  "releasedAt": "2026-12-25T08:44:00Z"
+}
